@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51xtv我要x影城_在线影讯购票指南_私人影厅观影体验</title>
+<meta name="description" content="51xtv我要x影城品牌官网，提供在线影讯查询、影厅选座购票指南、私人影厅包场与会员权益介绍，打造舒适沉浸式观影体验。">
+<meta name="keywords" content="51xtv我要x影城,在线影讯,私人影厅,影城购票,观影体验">
+<meta name="renderer" content="webkit">
+<meta property="og:title" content="51xtv我要x影城_在线影讯购票指南_私人影厅观影体验">
+<meta property="og:description" content="51xtv我要x影城品牌官网，在线影讯、影厅选座、私人影厅包场与会员权益一站式了解。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f3a8a;
+  --primary-2:#3b6ef5;
+  --accent:#f2a341;
+  --ink:#15223b;
+  --ink-2:#41506b;
+  --line:#dfe5f2;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#12805c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,138,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Helvetica Neue","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary-2),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+}
+.nav-links a:hover{background:#e8eefc;color:var(--primary);text-decoration:none}
+.nav-links a:active{background:#d9e3fb}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:1rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:#18306f}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 80% -10%,rgba(59,110,245,.22),transparent 65%),
+    linear-gradient(160deg,#eef3ff 0%,#f7f9ff 55%,#fdf6ea 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:clamp(2.2rem,5vw,4rem) 0 clamp(6rem,8vw,7rem);
+}
+.hero h1{color:var(--primary)}
+.hero .lead{font-size:clamp(1rem,1.7vw,1.12rem);color:var(--ink-2);max-width:38em}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.badges li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .85rem;font-size:.86rem;font-weight:600;color:var(--primary);
+  box-shadow:0 2px 8px rgba(31,58,138,.06);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:#18306f}
+.btn-ghost{background:#fff;color:var(--primary);border-color:#c9d6f5}
+.btn-ghost:hover{background:#eef3ff}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 24px 50px rgba(21,34,59,.20)}
+.hero-card{
+  position:absolute;left:-1rem;bottom:-1.6rem;
+  background:#fff;border-radius:14px;padding:.85rem 1.1rem;
+  box-shadow:var(--shadow);font-size:.86rem;color:var(--ink-2);max-width:78%;
+}
+.hero-card strong{display:block;color:var(--primary);font-size:1rem}
+
+/* ---------- generic section ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--primary-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.grid{display:grid;gap:1.3rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 16px rgba(31,58,138,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6f5}
+.card h3{color:var(--primary)}
+.card p:last-child{margin-bottom:0}
+.tag{
+  display:inline-block;background:#eef3ff;color:var(--primary);
+  border-radius:8px;padding:.15rem .55rem;font-size:.78rem;font-weight:700;margin-bottom:.6rem;
+}
+.tag.amber{background:#fdf1dd;color:#a5641a}
+
+/* ---------- movies ---------- */
+#movies{background:#fff;border-block:1px solid var(--line)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid #c9d6f5;background:#fff;color:var(--primary);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s;
+}
+.chip:hover{background:#eef3ff}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.movie-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.movie-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.movie-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.movie-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.movie-meta{font-size:.82rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.4rem}
+.movie-body h3{margin-bottom:.4rem;font-size:1.08rem}
+.movie-body p{font-size:.92rem;color:var(--ink-2)}
+.movie-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.score{font-weight:800;color:var(--accent);font-size:1.02rem}
+.like-btn{
+  margin-left:auto;border:1px solid #c9d6f5;background:#fff;color:var(--primary);
+  border-radius:999px;padding:.3rem .8rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s;
+}
+.like-btn:hover{background:#eef3ff}
+.like-btn.liked{background:var(--primary);color:#fff;border-color:var(--primary)}
+.empty-note{color:var(--ink-2);text-align:center;padding:2rem 1rem;display:none}
+
+/* ---------- experience ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{
+  position:relative;padding-left:1.9rem;margin-bottom:.75rem;color:var(--ink-2);
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.1rem;
+  width:1.3rem;height:1.3rem;border-radius:50%;
+  background:#e6f4ee;color:var(--ok);font-size:.82rem;font-weight:900;
+  display:grid;place-items:center;
+}
+
+/* ---------- plans ---------- */
+#plans{background:#fff;border-block:1px solid var(--line)}
+.plan{position:relative;display:flex;flex-direction:column}
+.plan .price{font-size:1.9rem;font-weight:800;color:var(--primary);margin:.3rem 0 .8rem}
+.plan .price span{font-size:.9rem;font-weight:600;color:var(--ink-2)}
+.plan ul{list-style:none;padding:0;margin:0 0 1.2rem;color:var(--ink-2);font-size:.93rem}
+.plan ul li{padding-left:1.3rem;position:relative;margin-bottom:.45rem}
+.plan ul li::before{content:"•";position:absolute;left:.2rem;color:var(--primary-2);font-weight:900}
+.plan.hot{border:2px solid var(--primary-2);box-shadow:0 14px 34px rgba(59,110,245,.16)}
+.plan .ribbon{
+  position:absolute;top:-13px;right:1.2rem;background:var(--accent);color:#3a2405;
+  font-size:.76rem;font-weight:800;padding:.18rem .7rem;border-radius:999px;
+}
+.plan .btn{margin-top:auto;text-align:center}
+
+/* ---------- news / list ---------- */
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;margin-bottom:1rem;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.news-item:hover{border-color:#c9d6f5;box-shadow:var(--shadow)}
+.news-item h3{margin-bottom:.35rem}
+.news-item .date{font-size:.82rem;color:var(--primary-2);font-weight:700}
+.news-item p{color:var(--ink-2);margin-bottom:0}
+
+/* ---------- faq ---------- */
+#faq{background:linear-gradient(180deg,#f5f7fc,#eef3ff)}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:.8rem;font-family:inherit;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .ind{
+  margin-left:auto;flex:none;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:#eef3ff;color:var(--primary);display:grid;place-items:center;
+  font-weight:900;transition:transform .2s ease;
+}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2)}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.95rem}
+
+/* ---------- contact / footer ---------- */
+.contact-box{
+  background:linear-gradient(135deg,var(--primary),#2b52c9);
+  color:#e8eeff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.contact-box h2{color:#fff}
+.contact-box p{color:#d5e0ff}
+.contact-actions{display:flex;flex-direction:column;gap:.7rem}
+.contact-actions .btn-primary{background:var(--accent);color:#33200a}
+.contact-actions .btn-primary:hover{background:#e7962f}
+.contact-actions .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.contact-actions .btn-ghost:hover{background:rgba(255,255,255,.12)}
+.site-footer{background:#111c33;color:#aebbd6;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#aebbd6}
+.site-footer a:hover{color:#fff}
+.footer-logo{color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.6rem}
+.footer-bottom{border-top:1px solid #24314d;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8290ad}
+
+/* ---------- toast & backtotop ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#111c33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:110;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.15rem;font-weight:900;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,background .18s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#18306f}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding-bottom:4rem}
+  .hero-card{position:static;margin-top:1rem;max-width:none}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .contact-box{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;flex-direction:column;gap:.2rem;
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 4vw 1rem;box-shadow:0 16px 30px rgba(21,34,59,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .g-3,.g-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .badges li{font-size:.8rem}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="51xtv我要x影城首页">
+      <span class="dot" aria-hidden="true"></span>51xtv我要x影城
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌介绍</a></li>
+      <li><a href="#movies">在线影讯</a></li>
+      <li><a href="#experience">观影体验</a></li>
+      <li><a href="#plans">会员方案</a></li>
+      <li><a href="#news">影城动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>51xtv我要x影城：把每一次观影都当作一次郑重赴约</h1>
+        <p class="lead">51xtv我要x影城是一个以在线影讯、影厅选座与私人影厅包场为核心服务的观影品牌。我们把排片信息、座位选择、会员权益和现场服务放进同一条顺畅的路径里，让想看电影的人少一点犹豫，多一点期待。</p>
+        <ul class="badges">
+          <li>实时影讯查询</li>
+          <li>影厅在线选座</li>
+          <li>私人影厅包场</li>
+          <li>会员积分权益</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#movies">查看近期影讯</a>
+          <a class="btn btn-ghost" href="#plans">了解会员方案</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="51xtv我要x影城内明亮宽敞的观影大厅与红色座椅" width="1000" height="667" loading="eager">
+        <figcaption class="hero-card">
+          <strong>今日影讯已更新</strong>
+          六大影厅同步排片，热门场次支持提前选座。
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About the cinema</span>
+        <h2 id="aboutTitle">一个把细节做在前面的城市影城</h2>
+        <p>51xtv我要x影城从一间社区放映厅起步，逐步形成以“影讯清晰、选座方便、服务稳定”为特点的观影空间。我们相信，好的观影体验并不只发生在银幕亮起的那两小时，它从你打开页面查排片的那一刻就已经开始。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="tag">影讯</span>
+          <h3>排片简洁到位</h3>
+          <p>每天更新的影讯列表会标注影片类型、时长、语言版本与适宜人群，方便第一次来51xtv我要x影城的观众快速判断。页面结构清晰，手机端也能一眼看清场次与剩余座位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">空间</span>
+          <h3>影厅各有性格</h3>
+          <p>我们保留了一间老式小厅，也布置了大银幕沉浸厅和适合家庭出行的亲子厅。不同影厅的座椅间距、灯光亮度和音效调校都不同，观众可以按影片类型挑选更适合的空间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">服务</span>
+          <h3>流程尽量不绕路</h3>
+          <p>从查询影讯到选座、取票、入场，51xtv我要x影城把关键节点都放在显眼位置。遇到临时改签或场次调整，服务台会主动给出替代方案，减少等待与来回沟通。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOVIES -->
+  <section id="movies" aria-labelledby="moviesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Now showing</span>
+        <h2 id="moviesTitle">在线影讯与近期热映影片</h2>
+        <p>以下为51xtv我要x影城近期排片中的代表性影片，按类型筛选即可查看对应影讯。点击“想看”可以记录你的关注，数字会实时变化。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按影片类型筛选影讯">
+        <button class="chip active" data-filter="all">全部影片</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+      </div>
+
+      <div class="grid g-3" id="movieGrid">
+        <article class="movie-card" data-type="剧情">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="剧情影片《长夜微光》在51xtv我要x影城的放映画面" loading="lazy" width="800" height="500">
+          <div class="movie-body">
+            <div class="movie-meta"><span>剧情</span><span>128 分钟</span><span>2 号厅</span></div>
+            <h3>长夜微光</h3>
+            <p>一部节奏克制的城市题材作品，讲述普通人在漫长夜里互相照亮的片段。51xtv我要x影城安排在音效柔和的小厅放映，适合安静观看。</p>
+            <div class="movie-foot">
+              <span class="score">9.1</span>
+              <button class="like-btn" data-count="326" aria-pressed="false">想看 326</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="科幻">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="科幻影片《环形航线》在51xtv我要x影城大银幕厅的放映画面" loading="lazy" width="800" height="500">
+          <div class="movie-body">
+            <div class="movie-meta"><span>科幻</span><span>142 分钟</span><span>IMAX 厅</span></div>
+            <h3>环形航线</h3>
+            <p>以近未来空间站为背景的科幻故事，视觉层次丰富。大银幕厅的高亮放映与环绕声场，是51xtv我要x影城为这部影片准备的观看方式。</p>
+            <div class="movie-foot">
+              <span class="score">9.3</span>
+              <button class="like-btn" data-count="512" aria-pressed="false">想看 512</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="动画">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="动画影片《云上邮局》亲子厅放映场景" loading="lazy" width="800" height="500">
+          <div class="movie-body">
+            <div class="movie-meta"><span>动画</span><span>96 分钟</span><span>亲子厅</span></div>
+            <h3>云上邮局</h3>
+            <p>画风温润的合家欢动画，讲述一封迟迟寄不到的信。亲子厅座椅高度经过调整，51xtv我要x影城提醒家长可提前为孩子选靠过道座位。</p>
+            <div class="movie-foot">
+              <span class="score">8.8</span>
+              <button class="like-btn" data-count="274" aria-pressed="false">想看 274</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="纪录">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="纪录影片《城市的第二层》在51xtv我要x影城的观影现场" loading="lazy" width="800" height="500">
+          <div class="movie-body">
+            <div class="movie-meta"><span>纪录</span><span>88 分钟</span><span>3 号厅</span></div>
+            <h3>城市的第二层</h3>
+            <p>记录城市更新中被忽略的角落，镜头安静而耐心。51xtv我要x影城为纪录片安排了固定观众交流场，映后有二十分钟自由讨论。</p>
+            <div class="movie-foot">
+              <span class="score">8.7</span>
+              <button class="like-btn" data-count="163" aria-pressed="false">想看 163</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="剧情">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="剧情影片《海边旅馆》在51xtv我要x影城的放映海报" loading="lazy" width="800" height="500">
+          <div class="movie-body">
+            <div class="movie-meta"><span>剧情</span><span>112 分钟</span><span>1 号厅</span></div>
+            <h3>海边旅馆</h3>
+            <p>把离别拍得轻缓的文艺片，色彩明亮，配乐克制。51xtv我要x影城建议提前十分钟入场，1 号厅的暖场灯光会随片头缓缓暗下。</p>
+            <div class="movie-foot">
+              <span class="score">8.9</span>
+              <button class="like-btn" data-count="231" aria-pressed="false">想看 231</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-type="科幻">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="科幻影片《微光信号》在51xtv我要x影城的放映画面" loading="lazy" width="800" height="500">
+          <div class="movie-body">
+            <div class="movie-meta"><span>科幻</span><span>136 分钟</span><span>IMAX 厅</span></div>
+            <h3>微光信号</h3>
+            <p>围绕一段异常电波展开的科幻悬疑，声音设计尤其突出。51xtv我要x影城在放映前提供音量说明，对声音敏感的观众可选后排座位。</p>
+            <div class="movie-foot">
+              <span class="score">9.0</span>
+              <button class="like-btn" data-count="408" aria-pressed="false">想看 408</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="movieEmpty">该类型下暂无可展示的影片，换个类型试试看。</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Experience</span>
+        <h2 id="expTitle">从选座到入场，51xtv我要x影城想把每一步都做好</h2>
+      </div>
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=1000&q=70" alt="51xtv我要x影城私人影厅的舒适沙发座椅与环绕音响" loading="lazy" width="1000" height="667">
+        </figure>
+        <div>
+          <h3>私人影厅，是给关系留一点空间</h3>
+          <p>不是所有电影都适合在一百多人的大空间里看。51xtv我要x影城的私人影厅提供独立入口、可调节座椅与小范围音响，适合生日聚会、小型分享会和需要安静讨论的观影片单。</p>
+          <p>预约时可以直接告知人数、片长和希望的灯光氛围，前台会预先调好设备。结束前十分钟会有柔和提示音，不打扰最后一幕的情绪。</p>
+          <ul class="checklist">
+            <li>独立包厢，支持 6 至 20 人预约</li>
+            <li>可调节座椅与独立灯光控制</li>
+            <li>提前入场布置与映后交流时段</li>
+            <li>会员预约可累计积分</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section id="plans" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Membership</span>
+        <h2 id="plansTitle">会员方案与观影权益</h2>
+        <p>51xtv我要x影城的会员体系以简单透明为目标：不设复杂门槛，权益直接对应你能用到的观影场景。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card plan">
+          <span class="tag">日常观影</span>
+          <h3>品质卡</h3>
+          <p class="price">¥99 <span>/ 年</span></p>
+          <ul>
+            <li>每月两张指定场次折扣券</li>
+            <li>线上选座免排队</li>
+            <li>会员日饮品第二杯半价</li>
+          </ul>
+          <button class="btn btn-ghost copy-plan" data-plan="品质卡">了解详情</button>
+        </article>
+
+        <article class="card plan hot">
+          <span class="ribbon">推荐</span>
+          <span class="tag amber">高频观影</span>
+          <h3>同行卡</h3>
+          <p class="price">¥199 <span>/ 年</span></p>
+          <ul>
+            <li>全年不限次选座服务费减免</li>
+            <li>每月一次私人影厅立减</li>
+            <li>优先预订热门场次座位</li>
+            <li>映后交流场次优先报名</li>
+          </ul>
+          <button class="btn btn-primary copy-plan" data-plan="同行卡">了解详情</button>
+        </article>
+
+        <article class="card plan">
+          <span class="tag">企业与小团体</span>
+          <h3>包场卡</h3>
+          <p class="price">¥899 <span>/ 季</span></p>
+          <ul>
+            <li>私人影厅季度包场额度</li>
+            <li>支持定制片单与入场布置</li>
+            <li>专属服务对接人</li>
+          </ul>
+          <button class="btn btn-ghost copy-plan" data-plan="包场卡">了解详情</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Newsroom</span>
+        <h2 id="newsTitle">51xtv我要x影城近期动态</h2>
+        <p>影讯调整、影厅升级与观影活动，都会在这里第一时间说明。</p>
+      </div>
+
+      <article class="news-item">
+        <span class="date">2026 年 11 月 28 日</span>
+        <h3>3 号厅完成声场调校，纪录片场次观影更安静</h3>
+        <p>51xtv我要x影城对 3 号厅进行了吸音处理与声场重新调校，重点改善中低频的清晰度。调整后，纪录片与文艺片的对白更易分辨，后排观众也能听清轻声台词。近期《城市的第二层》交流场已在新声场下试运行，观众反馈良好。</p>
+      </article>
+
+      <article class="news-item">
+        <span class="date">2026 年 11 月 16 日</span>
+        <h3>私人影厅开放周末午后时段预约</h3>
+        <p>应观众建议，51xtv我要x影城私人影厅新增周六、周日午后时段，支持 6 至 20 人预约。预约时可提前勾选是否需要映后讨论区布置，前台会按人数调整桌椅位置。会员使用包场额度预约，可同时累计积分。</p>
+      </article>
+
+      <article class="news-item">
+        <span class="date">2026 年 10 月 30 日</span>
+        <h3>在线影讯页面升级：支持按类型快速筛选</h3>
+        <p>51xtv我要x影城在线影讯页面完成改版，新增类型筛选与“想看”记录功能。观众可以在手机上快速筛选剧情、科幻、动画与纪录片场次，选座信息与现场排片保持同步，减少到店后再核对的步骤。</p>
+      </article>
+
+      <article class="news-item">
+        <span class="date">2026 年 10 月 12 日</span>
+        <h3>亲子厅调整座椅间距，方便儿童上下座</h3>
+        <p>亲子厅在秋季维护中调整了部分座椅间距，并增设靠过道的儿童优先座位。51xtv我要x影城提醒家长在选座时优先选择靠过道位置，便于中途离场照看孩子。动画影片场次入场前会提前开启照明。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于51xtv我要x影城的常见问题</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在线影讯和现场排片会不一致吗？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>51xtv我要x影城的在线影讯与现场排片保持同步更新。若遇临时调整，页面会标注变更说明，服务台也会为已选座观众提供改签或退票方案。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">私人影厅如何预约，需要提前多久？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可通过页面底部的预约入口提交人数、日期和片单需求，工作日建议提前两天，周末与节假日建议提前三至五天。51xtv我要x影城会在确认后回复具体时段与布置方案。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">会员权益可以和包场折扣同时使用吗？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>同行卡的私人影厅立减与包场卡额度不可叠加，但会员积分可以正常累计。具体规则在办理时会有书面说明，51xtv我要x影城不建议办理前未确认就下单。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">带孩子观影有哪些需要注意的地方？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议选择亲子厅场次并挑选靠过道座位，方便中途离场。51xtv我要x影城在动画场次入场前会提前开灯，散场时也会延长照明时间，减少拥挤。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">对声音比较敏感，应该选哪个影厅？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可优先选择 1 号厅或 3 号厅后排座位，声压相对柔和。51xtv我要x影城在声音设计较强的影片放映前会提供音量说明，观众也可向服务台索取耳塞。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <h2 id="contactTitle">来51xtv我要x影城，看一场不着急的电影</h2>
+          <p>无论是临时起意的工作日夜晚，还是提前计划好的周末聚会，我们都希望你能在这里找到合适的场次与座位。影讯、选座、包场咨询，一条消息就能问清楚。</p>
+        </div>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyLink">复制本页链接分享</button>
+          <a class="btn btn-ghost" href="#movies">返回在线影讯</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">51xtv我要x影城</div>
+        <p>以在线影讯与私人影厅为核心的观影空间，关注排片清晰度、选座便利性与现场服务的稳定性。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#movies">在线影讯</a></li>
+          <li><a href="#experience">观影体验</a></li>
+          <li><a href="#plans">会员方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li><a href="#news">影城动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">包场咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51xtv我要x影城 · 在线影讯与观影服务</span>
+      <span>营业时间 10:00 – 24:00 · 节假日以影讯公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "51xtv我要x影城",
+  "description": "51xtv我要x影城提供在线影讯查询、影厅选座、私人影厅包场与会员权益服务。",
+  "url": "https://www.example.com/",
+  "openingHours": "Mo-Su 10:00-24:00",
+  "priceRange": "¥¥",
+  "amenityFeature": [
+    {"@type":"LocationFeatureSpecification","name":"私人影厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"在线选座","value":true},
+    {"@type":"LocationFeatureSpecification","name":"亲子厅","value":true}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById("navToggle");
+  var navLinks=document.getElementById("navLinks");
+  navToggle.addEventListener("click",function(){
+    var open=navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+    navToggle.textContent=open?"收起":"菜单";
+  });
+  navLinks.addEventListener("click",function(e){
+    if(e.target.tagName==="A"){
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent="菜单";
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById("toast");
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove("show");},2200);
+  }
+
+  /* 影片类型筛选 */
+  var chips=document.querySelectorAll(".chip");
+  var cards=document.querySelectorAll("#movieGrid .movie-card");
+  var empty=document.getElementById("movieEmpty");
+  chips.forEach(function(chip){
+    chip.addEventListener("click",function(){
+      chips.forEach(function(c){c.classList.remove("active");});
+      chip.classList.add("active");
+      var f=chip.getAttribute("data-filter");
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(f==="all"||card.getAttribute("data-type")===f);
+        card.style.display=match?"flex":"none";
+        if(match) shown++;
+      });
+      empty.style.display=shown===0?"block":"none";
+    });
+  });
+
+  /* 想看点赞 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var base=parseInt(btn.getAttribute("data-count"),10);
+      var liked=btn.classList.toggle("liked");
+      btn.setAttribute("aria-pressed",liked?"true":"false");
+      var num=liked?base+1:base;
+      btn.textContent=(liked?"已想看 ":"想看 ")+num;
+      if(liked) showToast("已加入想看清单");
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click",function(){
+      var item=q.closest(".faq-item");
+      var panel=item.querySelector(".faq-a");
+      var open=item.classList.toggle("open");
+      q.setAttribute("aria-expanded",open?"true":"false");
+      if(open){
+        panel.style.maxHeight=panel.scrollHeight+"px";
+      }else{
+        panel.style.maxHeight="0px";
+      }
+    });
+  });
+
+  /* 会员方案按钮 */
+  document.querySelectorAll(".copy-plan").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      showToast(btn.getAttribute("data-plan")+"：请到服务台或在线咨询获取详细权益说明");
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById("copyLink").addEventListener("click",function(){
+    var url=window.location.href;
+    function done(){showToast("链接已复制，欢迎分享给同行的人");}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var t=document.createElement("textarea");
+      t.value=url;
+      t.style.position="fixed";
+      t.style.opacity="0";
+      document.body.appendChild(t);
+      t.select();
+      try{document.execCommand("copy");done();}catch(e){showToast("复制失败，请手动复制地址栏链接");}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    if(window.scrollY>420){toTop.classList.add("show");}else{toTop.classList.remove("show");}
+  },{passive:true});
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
